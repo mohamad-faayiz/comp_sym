@@ -1,0 +1,443 @@
+PARAMETER ...
+Namespace(model='vn_pointnet_partseg', batch_size=16, epoch=60, learning_rate=0.001, decay_rate=0.0001, step_size=15, lr_decay=0.5, gpu='0', optimizer='Adam', log_dir='final/vn_pointnet_aligned_f0.1', npoint=1024, normal=False, rot='aligned', pooling='mean', seed=0, train_frac=0.1, eval_every=10, num_workers=6, n_knn=40)
+The number of training data is: 1399
+The number of test data is: 2874
+No existing model, starting training from scratch...
+Epoch 1 (1/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.21590
+Epoch 2 (2/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.27411
+Epoch 3 (3/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.31451
+Epoch 4 (4/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.34046
+Epoch 5 (5/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.35679
+Epoch 6 (6/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.36329
+Epoch 7 (7/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.35453
+Epoch 8 (8/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.38055
+Epoch 9 (9/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.38424
+Epoch 10 (10/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.39305
+
+eval mIoU of Airplane       0.253614
+eval mIoU of Bag            0.449289
+eval mIoU of Cap            0.362216
+eval mIoU of Car            0.242384
+eval mIoU of Chair          0.381330
+eval mIoU of Earphone       0.374512
+eval mIoU of Guitar         0.227162
+eval mIoU of Knife          0.256686
+eval mIoU of Lamp           0.471272
+eval mIoU of Laptop         0.257167
+eval mIoU of Motorbike      0.170044
+eval mIoU of Mug            0.517434
+eval mIoU of Pistol         0.236609
+eval mIoU of Rocket         0.227566
+eval mIoU of Skateboard     0.436912
+eval mIoU of Table          0.519240
+Epoch 10 test Accuracy: 0.603963  Class avg mIOU: 0.336465   Inctance avg mIOU: 0.388612
+Saving at log/partseg/final/vn_pointnet_aligned_f0.1/checkpoints/best_model.pth
+Saving model....
+Best accuracy is: 0.60396
+Best class avg mIOU is: 0.33646
+Best inctance avg mIOU is: 0.38861
+Epoch 11 (11/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.39550
+Epoch 12 (12/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.40486
+Epoch 13 (13/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.41054
+Epoch 14 (14/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.40756
+Epoch 15 (15/60):
+Learning rate:0.001000
+BN momentum updated to: 0.100000
+
+Train accuracy is: 0.43046
+Epoch 16 (16/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.45829
+Epoch 17 (17/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.46278
+Epoch 18 (18/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.48244
+Epoch 19 (19/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.47782
+Epoch 20 (20/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.48937
+
+eval mIoU of Airplane       0.271995
+eval mIoU of Bag            0.460870
+eval mIoU of Cap            0.370906
+eval mIoU of Car            0.240860
+eval mIoU of Chair          0.422734
+eval mIoU of Earphone       0.376618
+eval mIoU of Guitar         0.262503
+eval mIoU of Knife          0.250708
+eval mIoU of Lamp           0.455331
+eval mIoU of Laptop         0.283996
+eval mIoU of Motorbike      0.201911
+eval mIoU of Mug            0.525448
+eval mIoU of Pistol         0.236473
+eval mIoU of Rocket         0.224028
+eval mIoU of Skateboard     0.437237
+eval mIoU of Table          0.547345
+Epoch 20 test Accuracy: 0.623950  Class avg mIOU: 0.348060   Inctance avg mIOU: 0.410880
+Saving at log/partseg/final/vn_pointnet_aligned_f0.1/checkpoints/best_model.pth
+Saving model....
+Best accuracy is: 0.62395
+Best class avg mIOU is: 0.34806
+Best inctance avg mIOU is: 0.41088
+Epoch 21 (21/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.49882
+Epoch 22 (22/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.48449
+Epoch 23 (23/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.49946
+Epoch 24 (24/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.51214
+Epoch 25 (25/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.51147
+Epoch 26 (26/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.53213
+Epoch 27 (27/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.53460
+Epoch 28 (28/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.54369
+Epoch 29 (29/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.56564
+Epoch 30 (30/60):
+Learning rate:0.000500
+BN momentum updated to: 0.050000
+
+Train accuracy is: 0.56942
+
+eval mIoU of Airplane       0.289338
+eval mIoU of Bag            0.492028
+eval mIoU of Cap            0.425203
+eval mIoU of Car            0.242232
+eval mIoU of Chair          0.443146
+eval mIoU of Earphone       0.506978
+eval mIoU of Guitar         0.490882
+eval mIoU of Knife          0.434491
+eval mIoU of Lamp           0.487187
+eval mIoU of Laptop         0.287559
+eval mIoU of Motorbike      0.195613
+eval mIoU of Mug            0.479419
+eval mIoU of Pistol         0.236101
+eval mIoU of Rocket         0.268648
+eval mIoU of Skateboard     0.439613
+eval mIoU of Table          0.561818
+Epoch 30 test Accuracy: 0.636065  Class avg mIOU: 0.392516   Inctance avg mIOU: 0.443787
+Saving at log/partseg/final/vn_pointnet_aligned_f0.1/checkpoints/best_model.pth
+Saving model....
+Best accuracy is: 0.63606
+Best class avg mIOU is: 0.39252
+Best inctance avg mIOU is: 0.44379
+Epoch 31 (31/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.60333
+Epoch 32 (32/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.61106
+Epoch 33 (33/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.62469
+Epoch 34 (34/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.63196
+Epoch 35 (35/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.64183
+Epoch 36 (36/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.63842
+Epoch 37 (37/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.64921
+Epoch 38 (38/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.65133
+Epoch 39 (39/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.65917
+Epoch 40 (40/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.66517
+
+eval mIoU of Airplane       0.456742
+eval mIoU of Bag            0.513687
+eval mIoU of Cap            0.390228
+eval mIoU of Car            0.240551
+eval mIoU of Chair          0.682159
+eval mIoU of Earphone       0.460606
+eval mIoU of Guitar         0.739063
+eval mIoU of Knife          0.703828
+eval mIoU of Lamp           0.509049
+eval mIoU of Laptop         0.316039
+eval mIoU of Motorbike      0.199963
+eval mIoU of Mug            0.545695
+eval mIoU of Pistol         0.235662
+eval mIoU of Rocket         0.244156
+eval mIoU of Skateboard     0.437332
+eval mIoU of Table          0.667142
+Epoch 40 test Accuracy: 0.753391  Class avg mIOU: 0.458869   Inctance avg mIOU: 0.577972
+Saving at log/partseg/final/vn_pointnet_aligned_f0.1/checkpoints/best_model.pth
+Saving model....
+Best accuracy is: 0.75339
+Best class avg mIOU is: 0.45887
+Best inctance avg mIOU is: 0.57797
+Epoch 41 (41/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.66970
+Epoch 42 (42/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.66067
+Epoch 43 (43/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.67638
+Epoch 44 (44/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.67987
+Epoch 45 (45/60):
+Learning rate:0.000250
+BN momentum updated to: 0.025000
+
+Train accuracy is: 0.69924
+Epoch 46 (46/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.69689
+Epoch 47 (47/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.70044
+Epoch 48 (48/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.69640
+Epoch 49 (49/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.71216
+Epoch 50 (50/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.70962
+
+eval mIoU of Airplane       0.481090
+eval mIoU of Bag            0.511369
+eval mIoU of Cap            0.397422
+eval mIoU of Car            0.241970
+eval mIoU of Chair          0.702487
+eval mIoU of Earphone       0.427321
+eval mIoU of Guitar         0.800173
+eval mIoU of Knife          0.666807
+eval mIoU of Lamp           0.529854
+eval mIoU of Laptop         0.323423
+eval mIoU of Motorbike      0.201933
+eval mIoU of Mug            0.537891
+eval mIoU of Pistol         0.237179
+eval mIoU of Rocket         0.282059
+eval mIoU of Skateboard     0.437889
+eval mIoU of Table          0.688856
+Epoch 50 test Accuracy: 0.768427  Class avg mIOU: 0.466733   Inctance avg mIOU: 0.596933
+Saving at log/partseg/final/vn_pointnet_aligned_f0.1/checkpoints/best_model.pth
+Saving model....
+Best accuracy is: 0.76843
+Best class avg mIOU is: 0.46673
+Best inctance avg mIOU is: 0.59693
+Epoch 51 (51/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.71885
+Epoch 52 (52/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.71187
+Epoch 53 (53/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.71586
+Epoch 54 (54/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.71959
+Epoch 55 (55/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.72637
+Epoch 56 (56/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.72202
+Epoch 57 (57/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.72276
+Epoch 58 (58/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.73273
+Epoch 59 (59/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.73517
+Epoch 60 (60/60):
+Learning rate:0.000125
+BN momentum updated to: 0.012500
+
+Train accuracy is: 0.73305
+
+eval mIoU of Airplane       0.498926
+eval mIoU of Bag            0.450610
+eval mIoU of Cap            0.374146
+eval mIoU of Car            0.242274
+eval mIoU of Chair          0.722956
+eval mIoU of Earphone       0.425833
+eval mIoU of Guitar         0.800754
+eval mIoU of Knife          0.706390
+eval mIoU of Lamp           0.544220
+eval mIoU of Laptop         0.305978
+eval mIoU of Motorbike      0.182662
+eval mIoU of Mug            0.521792
+eval mIoU of Pistol         0.235584
+eval mIoU of Rocket         0.276492
+eval mIoU of Skateboard     0.438199
+eval mIoU of Table          0.691139
+Epoch 60 test Accuracy: 0.779825  Class avg mIOU: 0.463622   Inctance avg mIOU: 0.605822
+Saving at log/partseg/final/vn_pointnet_aligned_f0.1/checkpoints/best_model.pth
+Saving model....
+Best accuracy is: 0.77982
+Best class avg mIOU is: 0.46673
+Best inctance avg mIOU is: 0.60582

@@ -1,0 +1,32 @@
+{
+ "model": "pointnet_partseg",
+ "log_dir": "final/pointnet_aligned_f0.25",
+ "test_rot": "aligned",
+ "seed": 0,
+ "ckpt": "last",
+ "epoch": 60,
+ "num_point": 1024,
+ "n_params": 8342395,
+ "eval_seconds": 3.9,
+ "instance_miou": 0.8025897970479088,
+ "class_miou": 0.7441560173275461,
+ "accuracy": 0.9142300175060891,
+ "per_category_miou": {
+  "Earphone": 0.6868678787502676,
+  "Motorbike": 0.4272449488513166,
+  "Rocket": 0.49921448845869376,
+  "Car": 0.6529286726205012,
+  "Laptop": 0.9502090210328162,
+  "Cap": 0.7621076702757784,
+  "Skateboard": 0.6997745207876823,
+  "Mug": 0.8673251695306734,
+  "Guitar": 0.8802965773551497,
+  "Bag": 0.7417956992133545,
+  "Lamp": 0.7428182060447788,
+  "Table": 0.8088251396497407,
+  "Airplane": 0.7712585070248692,
+  "Pistol": 0.7212456172977747,
+  "Chair": 0.8737171768530004,
+  "Knife": 0.820866983494339
+ }
+}

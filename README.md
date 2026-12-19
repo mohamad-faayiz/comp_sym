@@ -7,8 +7,6 @@ ShapeNetPart part segmentation. It asks three questions:
 2. **Data efficiency**: how do the models compare with 10, 25, 50 and 100% of the training data?
 3. **Augmentation vs. equivariance**: can PointNet trained on random rotations match a network that is equivariant by design?
 
-The full write-up is in [report/report.pdf](report/report.pdf).
-
 ![The same chair aligned, rotated about the vertical axis, and under a random 3D rotation](results/figures/chair_rotations.png)
 
 ## Results
@@ -43,7 +41,6 @@ Plain PointNet is better only when the test shapes are aligned. VN-PointNet has 
 | `vnn/log/partseg/final/` | Logs and scores of the reported runs (no model weights) |
 | `tools/` | Result tables, charts and a point cloud viewer |
 | `results/` | Generated tables and charts |
-| `report/` | Report source (IEEE format) and PDF |
 
 ## Setup
 

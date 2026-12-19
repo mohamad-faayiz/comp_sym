@@ -1,0 +1,9 @@
+final/pointnet_aligned_f1.0	pointnet_partseg	aligned	1.0	1904
+final/pointnet_so3_f1.0	pointnet_partseg	so3	1.0	1904
+final/pointnet_aligned_f0.1	pointnet_partseg	aligned	0.1	218
+final/pointnet_aligned_f0.25	pointnet_partseg	aligned	0.25	498
+final/pointnet_aligned_f0.5	pointnet_partseg	aligned	0.5	966
+final/vn_pointnet_aligned_f1.0	vn_pointnet_partseg	aligned	1.0	8867
+final/vn_pointnet_aligned_f0.1	vn_pointnet_partseg	aligned	0.1	719
+final/vn_pointnet_aligned_f0.25	vn_pointnet_partseg	aligned	0.25	1714
+final/vn_pointnet_aligned_f0.5	vn_pointnet_partseg	aligned	0.5	3371

@@ -1,0 +1,323 @@
+2026-12-15 00:39:19,424 - Model - INFO - PARAMETER ...
+2026-12-15 00:39:19,424 - Model - INFO - Namespace(model='vn_pointnet_partseg', batch_size=16, epoch=60, learning_rate=0.001, decay_rate=0.0001, step_size=15, lr_decay=0.5, gpu='0', optimizer='Adam', log_dir='final/vn_pointnet_aligned_f0.5', npoint=1024, normal=False, rot='aligned', pooling='mean', seed=0, train_frac=0.5, eval_every=10, num_workers=6, n_knn=40)
+2026-12-15 00:39:19,459 - Model - INFO - The number of training data is: 6998
+2026-12-15 00:39:19,460 - Model - INFO - The number of test data is: 2874
+2026-12-15 00:39:19,607 - Model - INFO - No existing model, starting training from scratch...
+2026-12-15 00:39:19,952 - Model - INFO - Epoch 1 (1/60):
+2026-12-15 00:39:19,952 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:40:15,835 - Model - INFO - Train accuracy is: 0.26464
+2026-12-15 00:40:15,872 - Model - INFO - Epoch 2 (2/60):
+2026-12-15 00:40:15,872 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:41:11,126 - Model - INFO - Train accuracy is: 0.35072
+2026-12-15 00:41:11,167 - Model - INFO - Epoch 3 (3/60):
+2026-12-15 00:41:11,167 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:42:06,427 - Model - INFO - Train accuracy is: 0.38678
+2026-12-15 00:42:06,467 - Model - INFO - Epoch 4 (4/60):
+2026-12-15 00:42:06,467 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:43:01,715 - Model - INFO - Train accuracy is: 0.41601
+2026-12-15 00:43:01,756 - Model - INFO - Epoch 5 (5/60):
+2026-12-15 00:43:01,756 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:43:57,001 - Model - INFO - Train accuracy is: 0.50539
+2026-12-15 00:43:57,043 - Model - INFO - Epoch 6 (6/60):
+2026-12-15 00:43:57,043 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:44:52,291 - Model - INFO - Train accuracy is: 0.58272
+2026-12-15 00:44:52,333 - Model - INFO - Epoch 7 (7/60):
+2026-12-15 00:44:52,333 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:45:47,577 - Model - INFO - Train accuracy is: 0.62645
+2026-12-15 00:45:47,617 - Model - INFO - Epoch 8 (8/60):
+2026-12-15 00:45:47,617 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:46:42,859 - Model - INFO - Train accuracy is: 0.65376
+2026-12-15 00:46:42,901 - Model - INFO - Epoch 9 (9/60):
+2026-12-15 00:46:42,901 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:47:38,129 - Model - INFO - Train accuracy is: 0.64497
+2026-12-15 00:47:38,176 - Model - INFO - Epoch 10 (10/60):
+2026-12-15 00:47:38,176 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:48:33,416 - Model - INFO - Train accuracy is: 0.67581
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Airplane       0.539508
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Bag            0.608627
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Cap            0.374849
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Car            0.243359
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Chair          0.728787
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Earphone       0.490538
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Guitar         0.773437
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Knife          0.666548
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Lamp           0.533676
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Laptop         0.343520
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Motorbike      0.246771
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Mug            0.521566
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Pistol         0.261242
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Rocket         0.356567
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Skateboard     0.438904
+2026-12-15 00:48:42,266 - Model - INFO - eval mIoU of Table          0.677549
+2026-12-15 00:48:42,266 - Model - INFO - Epoch 10 test Accuracy: 0.779897  Class avg mIOU: 0.487841   Inctance avg mIOU: 0.608487
+2026-12-15 00:48:42,266 - Model - INFO - Save model...
+2026-12-15 00:48:42,266 - Model - INFO - Saving at log/partseg/final/vn_pointnet_aligned_f0.5/checkpoints/best_model.pth
+2026-12-15 00:48:42,300 - Model - INFO - Saving model....
+2026-12-15 00:48:42,301 - Model - INFO - Best accuracy is: 0.77990
+2026-12-15 00:48:42,301 - Model - INFO - Best class avg mIOU is: 0.48784
+2026-12-15 00:48:42,301 - Model - INFO - Best inctance avg mIOU is: 0.60849
+2026-12-15 00:48:42,301 - Model - INFO - Epoch 11 (11/60):
+2026-12-15 00:48:42,301 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:49:37,536 - Model - INFO - Train accuracy is: 0.68803
+2026-12-15 00:49:37,578 - Model - INFO - Epoch 12 (12/60):
+2026-12-15 00:49:37,578 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:50:32,810 - Model - INFO - Train accuracy is: 0.70086
+2026-12-15 00:50:32,852 - Model - INFO - Epoch 13 (13/60):
+2026-12-15 00:50:32,852 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:51:28,085 - Model - INFO - Train accuracy is: 0.71009
+2026-12-15 00:51:28,126 - Model - INFO - Epoch 14 (14/60):
+2026-12-15 00:51:28,126 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:52:23,376 - Model - INFO - Train accuracy is: 0.71562
+2026-12-15 00:52:23,417 - Model - INFO - Epoch 15 (15/60):
+2026-12-15 00:52:23,417 - Model - INFO - Learning rate:0.001000
+2026-12-15 00:53:18,644 - Model - INFO - Train accuracy is: 0.73266
+2026-12-15 00:53:18,686 - Model - INFO - Epoch 16 (16/60):
+2026-12-15 00:53:18,687 - Model - INFO - Learning rate:0.000500
+2026-12-15 00:54:13,917 - Model - INFO - Train accuracy is: 0.76835
+2026-12-15 00:54:13,959 - Model - INFO - Epoch 17 (17/60):
+2026-12-15 00:54:13,959 - Model - INFO - Learning rate:0.000500
+2026-12-15 00:55:09,188 - Model - INFO - Train accuracy is: 0.79902
+2026-12-15 00:55:09,230 - Model - INFO - Epoch 18 (18/60):
+2026-12-15 00:55:09,230 - Model - INFO - Learning rate:0.000500
+2026-12-15 00:56:04,453 - Model - INFO - Train accuracy is: 0.81725
+2026-12-15 00:56:04,494 - Model - INFO - Epoch 19 (19/60):
+2026-12-15 00:56:04,494 - Model - INFO - Learning rate:0.000500
+2026-12-15 00:56:59,724 - Model - INFO - Train accuracy is: 0.83288
+2026-12-15 00:56:59,766 - Model - INFO - Epoch 20 (20/60):
+2026-12-15 00:56:59,766 - Model - INFO - Learning rate:0.000500
+2026-12-15 00:57:54,985 - Model - INFO - Train accuracy is: 0.83619
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Airplane       0.660456
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Bag            0.545570
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Cap            0.396817
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Car            0.284791
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Chair          0.758178
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Earphone       0.476202
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Guitar         0.835279
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Knife          0.723676
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Lamp           0.594368
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Laptop         0.395836
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Motorbike      0.259826
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Mug            0.586747
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Pistol         0.384612
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Rocket         0.385909
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Skateboard     0.439086
+2026-12-15 00:58:03,616 - Model - INFO - eval mIoU of Table          0.712018
+2026-12-15 00:58:03,616 - Model - INFO - Epoch 20 test Accuracy: 0.821087  Class avg mIOU: 0.527461   Inctance avg mIOU: 0.657860
+2026-12-15 00:58:03,616 - Model - INFO - Save model...
+2026-12-15 00:58:03,616 - Model - INFO - Saving at log/partseg/final/vn_pointnet_aligned_f0.5/checkpoints/best_model.pth
+2026-12-15 00:58:03,671 - Model - INFO - Saving model....
+2026-12-15 00:58:03,671 - Model - INFO - Best accuracy is: 0.82109
+2026-12-15 00:58:03,671 - Model - INFO - Best class avg mIOU is: 0.52746
+2026-12-15 00:58:03,671 - Model - INFO - Best inctance avg mIOU is: 0.65786
+2026-12-15 00:58:03,671 - Model - INFO - Epoch 21 (21/60):
+2026-12-15 00:58:03,671 - Model - INFO - Learning rate:0.000500
+2026-12-15 00:58:58,900 - Model - INFO - Train accuracy is: 0.84092
+2026-12-15 00:58:58,941 - Model - INFO - Epoch 22 (22/60):
+2026-12-15 00:58:58,941 - Model - INFO - Learning rate:0.000500
+2026-12-15 00:59:54,167 - Model - INFO - Train accuracy is: 0.84654
+2026-12-15 00:59:54,209 - Model - INFO - Epoch 23 (23/60):
+2026-12-15 00:59:54,209 - Model - INFO - Learning rate:0.000500
+2026-12-15 01:00:49,437 - Model - INFO - Train accuracy is: 0.85216
+2026-12-15 01:00:49,480 - Model - INFO - Epoch 24 (24/60):
+2026-12-15 01:00:49,480 - Model - INFO - Learning rate:0.000500
+2026-12-15 01:01:44,705 - Model - INFO - Train accuracy is: 0.84984
+2026-12-15 01:01:44,747 - Model - INFO - Epoch 25 (25/60):
+2026-12-15 01:01:44,748 - Model - INFO - Learning rate:0.000500
+2026-12-15 01:02:39,970 - Model - INFO - Train accuracy is: 0.85290
+2026-12-15 01:02:40,013 - Model - INFO - Epoch 26 (26/60):
+2026-12-15 01:02:40,013 - Model - INFO - Learning rate:0.000500
+2026-12-15 01:03:35,238 - Model - INFO - Train accuracy is: 0.85593
+2026-12-15 01:03:35,280 - Model - INFO - Epoch 27 (27/60):
+2026-12-15 01:03:35,280 - Model - INFO - Learning rate:0.000500
+2026-12-15 01:04:30,510 - Model - INFO - Train accuracy is: 0.85694
+2026-12-15 01:04:30,552 - Model - INFO - Epoch 28 (28/60):
+2026-12-15 01:04:30,553 - Model - INFO - Learning rate:0.000500
+2026-12-15 01:05:25,778 - Model - INFO - Train accuracy is: 0.85851
+2026-12-15 01:05:25,820 - Model - INFO - Epoch 29 (29/60):
+2026-12-15 01:05:25,820 - Model - INFO - Learning rate:0.000500
+2026-12-15 01:06:21,044 - Model - INFO - Train accuracy is: 0.86230
+2026-12-15 01:06:21,086 - Model - INFO - Epoch 30 (30/60):
+2026-12-15 01:06:21,086 - Model - INFO - Learning rate:0.000500
+2026-12-15 01:07:16,312 - Model - INFO - Train accuracy is: 0.86187
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Airplane       0.705375
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Bag            0.626994
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Cap            0.659763
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Car            0.388276
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Chair          0.798890
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Earphone       0.507581
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Guitar         0.847986
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Knife          0.713668
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Lamp           0.670676
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Laptop         0.438281
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Motorbike      0.290609
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Mug            0.505956
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Pistol         0.509675
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Rocket         0.412893
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Skateboard     0.469113
+2026-12-15 01:07:24,933 - Model - INFO - eval mIoU of Table          0.714200
+2026-12-15 01:07:24,933 - Model - INFO - Epoch 30 test Accuracy: 0.850491  Class avg mIOU: 0.578746   Inctance avg mIOU: 0.692125
+2026-12-15 01:07:24,933 - Model - INFO - Save model...
+2026-12-15 01:07:24,933 - Model - INFO - Saving at log/partseg/final/vn_pointnet_aligned_f0.5/checkpoints/best_model.pth
+2026-12-15 01:07:24,985 - Model - INFO - Saving model....
+2026-12-15 01:07:24,986 - Model - INFO - Best accuracy is: 0.85049
+2026-12-15 01:07:24,986 - Model - INFO - Best class avg mIOU is: 0.57875
+2026-12-15 01:07:24,986 - Model - INFO - Best inctance avg mIOU is: 0.69212
+2026-12-15 01:07:24,986 - Model - INFO - Epoch 31 (31/60):
+2026-12-15 01:07:24,986 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:08:20,216 - Model - INFO - Train accuracy is: 0.87279
+2026-12-15 01:08:20,258 - Model - INFO - Epoch 32 (32/60):
+2026-12-15 01:08:20,258 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:09:15,484 - Model - INFO - Train accuracy is: 0.87546
+2026-12-15 01:09:15,526 - Model - INFO - Epoch 33 (33/60):
+2026-12-15 01:09:15,526 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:10:10,754 - Model - INFO - Train accuracy is: 0.87621
+2026-12-15 01:10:10,795 - Model - INFO - Epoch 34 (34/60):
+2026-12-15 01:10:10,795 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:11:06,023 - Model - INFO - Train accuracy is: 0.87669
+2026-12-15 01:11:06,065 - Model - INFO - Epoch 35 (35/60):
+2026-12-15 01:11:06,065 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:12:01,288 - Model - INFO - Train accuracy is: 0.87999
+2026-12-15 01:12:01,330 - Model - INFO - Epoch 36 (36/60):
+2026-12-15 01:12:01,330 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:12:56,557 - Model - INFO - Train accuracy is: 0.88106
+2026-12-15 01:12:56,604 - Model - INFO - Epoch 37 (37/60):
+2026-12-15 01:12:56,605 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:13:51,827 - Model - INFO - Train accuracy is: 0.88119
+2026-12-15 01:13:51,871 - Model - INFO - Epoch 38 (38/60):
+2026-12-15 01:13:51,871 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:14:47,101 - Model - INFO - Train accuracy is: 0.88422
+2026-12-15 01:14:47,144 - Model - INFO - Epoch 39 (39/60):
+2026-12-15 01:14:47,144 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:15:42,370 - Model - INFO - Train accuracy is: 0.88395
+2026-12-15 01:15:42,412 - Model - INFO - Epoch 40 (40/60):
+2026-12-15 01:15:42,412 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:16:37,641 - Model - INFO - Train accuracy is: 0.88380
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Airplane       0.705294
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Bag            0.637689
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Cap            0.693900
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Car            0.466953
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Chair          0.816329
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Earphone       0.532881
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Guitar         0.856370
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Knife          0.727969
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Lamp           0.688415
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Laptop         0.620033
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Motorbike      0.350891
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Mug            0.718036
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Pistol         0.620879
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Rocket         0.453659
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Skateboard     0.488235
+2026-12-15 01:16:46,261 - Model - INFO - eval mIoU of Table          0.749636
+2026-12-15 01:16:46,261 - Model - INFO - Epoch 40 test Accuracy: 0.860332  Class avg mIOU: 0.632948   Inctance avg mIOU: 0.725303
+2026-12-15 01:16:46,261 - Model - INFO - Save model...
+2026-12-15 01:16:46,261 - Model - INFO - Saving at log/partseg/final/vn_pointnet_aligned_f0.5/checkpoints/best_model.pth
+2026-12-15 01:16:46,314 - Model - INFO - Saving model....
+2026-12-15 01:16:46,314 - Model - INFO - Best accuracy is: 0.86033
+2026-12-15 01:16:46,314 - Model - INFO - Best class avg mIOU is: 0.63295
+2026-12-15 01:16:46,314 - Model - INFO - Best inctance avg mIOU is: 0.72530
+2026-12-15 01:16:46,314 - Model - INFO - Epoch 41 (41/60):
+2026-12-15 01:16:46,314 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:17:41,539 - Model - INFO - Train accuracy is: 0.88474
+2026-12-15 01:17:41,581 - Model - INFO - Epoch 42 (42/60):
+2026-12-15 01:17:41,581 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:18:36,807 - Model - INFO - Train accuracy is: 0.88488
+2026-12-15 01:18:36,848 - Model - INFO - Epoch 43 (43/60):
+2026-12-15 01:18:36,849 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:19:32,087 - Model - INFO - Train accuracy is: 0.88801
+2026-12-15 01:19:32,129 - Model - INFO - Epoch 44 (44/60):
+2026-12-15 01:19:32,129 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:20:27,356 - Model - INFO - Train accuracy is: 0.88675
+2026-12-15 01:20:27,398 - Model - INFO - Epoch 45 (45/60):
+2026-12-15 01:20:27,398 - Model - INFO - Learning rate:0.000250
+2026-12-15 01:21:22,626 - Model - INFO - Train accuracy is: 0.88884
+2026-12-15 01:21:22,668 - Model - INFO - Epoch 46 (46/60):
+2026-12-15 01:21:22,668 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:22:17,893 - Model - INFO - Train accuracy is: 0.89378
+2026-12-15 01:22:17,935 - Model - INFO - Epoch 47 (47/60):
+2026-12-15 01:22:17,935 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:23:13,160 - Model - INFO - Train accuracy is: 0.89518
+2026-12-15 01:23:13,202 - Model - INFO - Epoch 48 (48/60):
+2026-12-15 01:23:13,202 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:24:08,433 - Model - INFO - Train accuracy is: 0.89698
+2026-12-15 01:24:08,475 - Model - INFO - Epoch 49 (49/60):
+2026-12-15 01:24:08,475 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:25:03,708 - Model - INFO - Train accuracy is: 0.89754
+2026-12-15 01:25:03,749 - Model - INFO - Epoch 50 (50/60):
+2026-12-15 01:25:03,749 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:25:58,971 - Model - INFO - Train accuracy is: 0.89875
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Airplane       0.732932
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Bag            0.660788
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Cap            0.742280
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Car            0.522250
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Chair          0.822802
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Earphone       0.512940
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Guitar         0.867103
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Knife          0.774208
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Lamp           0.733064
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Laptop         0.692911
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Motorbike      0.360452
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Mug            0.786309
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Pistol         0.618034
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Rocket         0.499072
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Skateboard     0.508028
+2026-12-15 01:26:07,589 - Model - INFO - eval mIoU of Table          0.770354
+2026-12-15 01:26:07,590 - Model - INFO - Epoch 50 test Accuracy: 0.882052  Class avg mIOU: 0.662720   Inctance avg mIOU: 0.749382
+2026-12-15 01:26:07,590 - Model - INFO - Save model...
+2026-12-15 01:26:07,590 - Model - INFO - Saving at log/partseg/final/vn_pointnet_aligned_f0.5/checkpoints/best_model.pth
+2026-12-15 01:26:07,648 - Model - INFO - Saving model....
+2026-12-15 01:26:07,648 - Model - INFO - Best accuracy is: 0.88205
+2026-12-15 01:26:07,648 - Model - INFO - Best class avg mIOU is: 0.66272
+2026-12-15 01:26:07,648 - Model - INFO - Best inctance avg mIOU is: 0.74938
+2026-12-15 01:26:07,648 - Model - INFO - Epoch 51 (51/60):
+2026-12-15 01:26:07,648 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:27:02,875 - Model - INFO - Train accuracy is: 0.90020
+2026-12-15 01:27:02,916 - Model - INFO - Epoch 52 (52/60):
+2026-12-15 01:27:02,917 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:27:58,142 - Model - INFO - Train accuracy is: 0.89970
+2026-12-15 01:27:58,184 - Model - INFO - Epoch 53 (53/60):
+2026-12-15 01:27:58,184 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:28:53,413 - Model - INFO - Train accuracy is: 0.89943
+2026-12-15 01:28:53,455 - Model - INFO - Epoch 54 (54/60):
+2026-12-15 01:28:53,455 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:29:48,690 - Model - INFO - Train accuracy is: 0.90282
+2026-12-15 01:29:48,731 - Model - INFO - Epoch 55 (55/60):
+2026-12-15 01:29:48,732 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:30:43,966 - Model - INFO - Train accuracy is: 0.90082
+2026-12-15 01:30:44,008 - Model - INFO - Epoch 56 (56/60):
+2026-12-15 01:30:44,008 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:31:39,238 - Model - INFO - Train accuracy is: 0.90085
+2026-12-15 01:31:39,280 - Model - INFO - Epoch 57 (57/60):
+2026-12-15 01:31:39,280 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:32:34,505 - Model - INFO - Train accuracy is: 0.90233
+2026-12-15 01:32:34,548 - Model - INFO - Epoch 58 (58/60):
+2026-12-15 01:32:34,548 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:33:29,775 - Model - INFO - Train accuracy is: 0.90229
+2026-12-15 01:33:29,817 - Model - INFO - Epoch 59 (59/60):
+2026-12-15 01:33:29,817 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:34:25,049 - Model - INFO - Train accuracy is: 0.90235
+2026-12-15 01:34:25,092 - Model - INFO - Epoch 60 (60/60):
+2026-12-15 01:34:25,092 - Model - INFO - Learning rate:0.000125
+2026-12-15 01:35:20,322 - Model - INFO - Train accuracy is: 0.90275
+2026-12-15 01:35:28,950 - Model - INFO - eval mIoU of Airplane       0.752245
+2026-12-15 01:35:28,950 - Model - INFO - eval mIoU of Bag            0.601142
+2026-12-15 01:35:28,950 - Model - INFO - eval mIoU of Cap            0.744544
+2026-12-15 01:35:28,951 - Model - INFO - eval mIoU of Car            0.520265
+2026-12-15 01:35:28,951 - Model - INFO - eval mIoU of Chair          0.844351
+2026-12-15 01:35:28,951 - Model - INFO - eval mIoU of Earphone       0.559320
+2026-12-15 01:35:28,951 - Model - INFO - eval mIoU of Guitar         0.863889
+2026-12-15 01:35:28,951 - Model - INFO - eval mIoU of Knife          0.774553
+2026-12-15 01:35:28,951 - Model - INFO - eval mIoU of Lamp           0.722376
+2026-12-15 01:35:28,951 - Model - INFO - eval mIoU of Laptop         0.698045
+2026-12-15 01:35:28,951 - Model - INFO - eval mIoU of Motorbike      0.382882
+2026-12-15 01:35:28,951 - Model - INFO - eval mIoU of Mug            0.794332
+2026-12-15 01:35:28,951 - Model - INFO - eval mIoU of Pistol         0.633942
+2026-12-15 01:35:28,951 - Model - INFO - eval mIoU of Rocket         0.485911
+2026-12-15 01:35:28,951 - Model - INFO - eval mIoU of Skateboard     0.526115
+2026-12-15 01:35:28,951 - Model - INFO - eval mIoU of Table          0.768706
+2026-12-15 01:35:28,951 - Model - INFO - Epoch 60 test Accuracy: 0.885122  Class avg mIOU: 0.667039   Inctance avg mIOU: 0.756105
+2026-12-15 01:35:28,951 - Model - INFO - Save model...
+2026-12-15 01:35:28,951 - Model - INFO - Saving at log/partseg/final/vn_pointnet_aligned_f0.5/checkpoints/best_model.pth
+2026-12-15 01:35:29,004 - Model - INFO - Saving model....
+2026-12-15 01:35:29,004 - Model - INFO - Best accuracy is: 0.88512
+2026-12-15 01:35:29,004 - Model - INFO - Best class avg mIOU is: 0.66704
+2026-12-15 01:35:29,004 - Model - INFO - Best inctance avg mIOU is: 0.75610

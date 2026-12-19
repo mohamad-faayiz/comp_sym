@@ -1,0 +1,16 @@
+# Dataset (download it separately, see README)
+/data/
+
+# Model weights
+*.pth
+
+__pycache__/
+*.pyc
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+
+# Viewer output
+tools/viz*.png
